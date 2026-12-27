@@ -1,4 +1,8 @@
-Unduh file **`Karsa.apk`** langsung dari repository ini, lalu install di perangkat Android.
+## Unduh
+
+* **[Unduh Karsa.apk (Versi Terbaru)](https://github.com/danangkusuma/karsa/releases/latest/download/app-debug.apk)**
+* Atau lihat semua versi di halaman **[Releases](https://github.com/danangkusuma/karsa/releases)**.
+
 
 ## Fitur Utama
 

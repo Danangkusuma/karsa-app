@@ -1,7 +1,7 @@
 ## Unduh
 
-* **[Unduh Karsa.apk (Versi Terbaru)](https://github.com/danangkusuma/karsa/releases/latest/download/app-debug.apk)**
-* Atau lihat semua versi di halaman **[Releases](https://github.com/danangkusuma/karsa/releases)**.
+* **[Unduh Karsa.apk (Versi Terbaru)] **(https://github.com/Danangkusuma/karsa-app/releases/tag/v.1.0)**
+* Atau lihat semua versi di halaman **[Releases](https://github.com/Danangkusuma/karsa-app/releases/)**.
 
 
 ## Fitur Utama
